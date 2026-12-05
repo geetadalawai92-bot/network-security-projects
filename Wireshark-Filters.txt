@@ -1,1 +1,33 @@
+No.         Display Filter       Purpose
 
+1             ip                 IPv4 traffic
+
+2              tcp               TCP traffic
+
+3              udp               UDP traffic
+
+4              dns               DNS traffic
+
+5              http              HTTP traffic
+
+6              tls               HTTPS/TLS traffic
+
+7              icmp              Ping traffic
+
+8              arp               ARP traffic
+
+9              tcp.flags.syn == 1 && tcp.flags.ack == 0    TCP connection requests
+
+10             tcp.flags.reset == 1    TCP reset packets
+
+11             tcp.analysis.retransmission   TCP retransmissions
+
+12             dns.flags.response == 0       DNS queries
+
+13             dns.flags.rcode != 0        DNS error responses
+
+14              tcp.port == 443          HTTPS port traffic
+
+15              ip.addr == 192.168.1.10
+
+Traffic involving a specific IP
