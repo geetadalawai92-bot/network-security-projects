@@ -13,4 +13,4 @@ using Nmap.
 - Network discovery
 - Port analysis
 - Service identification
-- Security assessmen
+- Security assessment
