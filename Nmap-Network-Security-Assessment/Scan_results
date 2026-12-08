@@ -36,14 +36,57 @@ PORT     STATE SERVICE
 
 Nmap done: 1 IP address (1 host up) scanned in 0.27 seconds
 
-C:\Users\Nisarga Computer Gkk>nmap -oN first-scan.txt 127.0.0.1
+C:\Users\Nisarga Computer Gkk>nmap -oN first-scan.txt 127.0.0.1  
 Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-08 12:15 +0400
 Nmap scan report for localhost (127.0.0.1)
 Host is up (0.00011s latency).
 Not shown: 997 closed tcp ports (reset)
+
+
+C:\Users\Nisarga Computer Gkk>ipconfig
+
+Windows IP Configuration
+Ethernet adapter Ethernet:
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+Ethernet adapter Ethernet 2:
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::4e38:924:c98d:123e%53
+   IPv4 Address. . . . . . . . . . . : 192.168.56.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . :
+Wireless LAN adapter Local Area Connection* 13:
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+Wireless LAN adapter Local Area Connection* 14:
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+Wireless LAN adapter Wi-Fi:
+   Connection-specific DNS Suffix  . :
+   IPv6 Address. . . . . . . . . . . : 2a00:f29:260:cf3:22d7:46bc:4fcb:2
+   IPv6 Address. . . . . . . . . . . : 2a00:f29:260:cf3:780c:8a3:3945:7270
+   IPv6 Address. . . . . . . . . . . : fd22:d746:bc4f:cb00:ed44:ab6f:426a:23ac
+   Temporary IPv6 Address. . . . . . : 2a00:f29:260:cf3:e02f:3587:397:1ad8
+   Temporary IPv6 Address. . . . . . : fd22:d746:bc4f:cb00:e02f:3587:397:1ad8
+   Link-local IPv6 Address . . . . . : fe80::e75a:5c3:a0e3:6b7d%7
+   IPv4 Address. . . . . . . . . . . : 192.168.8.5
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : fe80::76d4:2498:1da1:a120%7
+                                       192.168.8.1
+Ethernet adapter Bluetooth Network Connection:
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :  
 PORT     STATE SERVICE
 135/tcp  open  msrpc
 445/tcp  open  microsoft-ds
 7070/tcp open  realserver
-
 Nmap done: 1 IP address (1 host up) scanned in 0.27 seconds
+IPv4 Address - 192.168.8.5
+Subnet Mask - 255.255.255.0
+Default Gateway - fe80::76d4:2498:1da1:a120%7  192.168.8.1
+
+C:\Users\Nisarga Computer Gkk>nmap -sn 127.0.0.1
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-08 12:27 +0400
+Nmap scan report for localhost (127.0.0.1)
+Host is up.
+Nmap done: 1 IP address (1 host up) scanned in 0.20 seconds
