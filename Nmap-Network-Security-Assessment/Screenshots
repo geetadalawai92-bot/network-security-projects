@@ -1,1 +1,49 @@
+C:\Users\Nisarga Computer Gkk>nmap 127.0.0.1
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-08 12:08 +0400
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00011s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+445/tcp  open  microsoft-ds
+7070/tcp open  realserver
 
+Nmap done: 1 IP address (1 host up) scanned in 0.28 seconds
+
+C:\Users\Nisarga Computer Gkk>nmap localhost
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-08 12:10 +0400
+Warning: Hostname localhost resolves to 2 IPs. Using 127.0.0.1.
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00024s latency).
+Other addresses for localhost (not scanned): ::1
+Not shown: 997 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+445/tcp  open  microsoft-ds
+7070/tcp open  realserver
+
+Nmap done: 1 IP address (1 host up) scanned in 0.27 seconds
+
+C:\Users\Nisarga Computer Gkk>nmap 127.0.0.1
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-08 12:14 +0400
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00011s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+445/tcp  open  microsoft-ds
+7070/tcp open  realserver
+
+Nmap done: 1 IP address (1 host up) scanned in 0.27 seconds
+
+C:\Users\Nisarga Computer Gkk>nmap -oN first-scan.txt 127.0.0.1
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-08 12:15 +0400
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00011s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+445/tcp  open  microsoft-ds
+7070/tcp open  realserver
+
+Nmap done: 1 IP address (1 host up) scanned in 0.27 seconds
